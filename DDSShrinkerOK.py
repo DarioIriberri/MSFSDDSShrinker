@@ -59,7 +59,7 @@ EXCLUDED_SUFFIXES = [
     "MARKING", "MARKINGS", "MARK",
     "PAINT", "STRIPE", "STRIPES",
     "STENCIL", "CHEVRON", "EDGE", "LINE"
-    "DESIGNATOR", "NUMBER",
+    "DESIGNATOR", "NUMBER", "LETTER",
 
     # Runway / taxiway surfaces and markings
     "RUNWAY", "RWY",
