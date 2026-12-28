@@ -48,7 +48,7 @@ EXCLUDED_SUFFIXES = [
 
     # Ground surfaces
     "DIRT", "EARTH", "SOIL", "PUDDLE"
-    "GRAVEL", "GRIT", "SAND", "MUD",
+    "GRAVEL", "GRIT", "SAND", "MUD", "AERIAL",
     "GROUND", "GROND", "TERRAIN", "DECAL",
 
     # Grass / vegetation
